@@ -1,0 +1,56 @@
+User-agent: *
+
+Disallow: /admin
+Disallow: /admin/secret
+
+Disallow: /admin/hidden
+Disallow: /admin/hidden/panel
+
+Disallow: /admin/private
+Disallow: /admin/private/console
+
+Disallow: /admin/internal
+Disallow: /admin/internal/control
+
+Disallow: /admin/secure/portal
+Disallow: /admin/secure/access
+
+Disallow: /admin/restricted/view
+Disallow: /admin/restricted/data
+
+Disallow: /admin/config
+Disallow: /admin/config/settings
+
+Disallow: /admin/manage
+Disallow: /admin/manage/users
+
+Disallow: /admin/root/terminal
+
+Disallow: /portal
+Disallow: /portal/secret
+Disallow: /portal/secret/dashboard
+
+Disallow: /portal/hidden/panel
+Disallow: /portal/private/console
+Disallow: /portal/internal/control
+
+Disallow: /dashboard
+Disallow: /dashboard/secret
+Disallow: /dashboard/hidden/panel
+Disallow: /dashboard/private/access
+Disallow: /admin/secret/dashboard
+
+Disallow: /control
+Disallow: /control/secret
+Disallow: /control/panel
+Disallow: /control/hidden/console
+
+Disallow: /system
+Disallow: /system/secret
+Disallow: /system/private/dashboard
+Disallow: /system/internal/panel
+
+Disallow: /staff
+Disallow: /staff/secret
+Disallow: /staff/hidden
+Disallow: /staff/private/dashboard
